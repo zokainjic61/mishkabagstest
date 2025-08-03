@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mishka - Ženske torbice</title>
+    <meta name="description" content="Mishka - kvalitetne ženske torbice za svaki dan. Pronađite savršenu torbicu za svoj stil.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigacija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Mishka</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Početna</a></li>
+                <li><a href="#catalog" class="nav-link">Torbice</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="wishlist-btn" id="wishlistBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span class="wishlist-count" id="wishlistCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero sekcija -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Mishka Kolekcija</h1>
+            <p>Otkrijte jedinstvene ženske torbice koje spajaju stil i funkcionalnost</p>
+            <button class="btn btn-primary hero-cta" id="heroCta">Pogledaj kolekciju</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=80" alt="Mishka torbice">
+        </div>
+    </section>
+
+    <!-- Katalog -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <div class="catalog-header">
+                <h2>Naša Kolekcija</h2>
+                <p class="free-shipping">✓ Besplatna dostava & povrat</p>
+            </div>
+            
+            <div class="catalog-filters">
+                <div class="filter-group">
+                    <label for="categoryFilter">Kategorija:</label>
+                    <select id="categoryFilter" class="form-control">
+                        <option value="">Sve kategorije</option>
+                        <option value="Tote">Tote</option>
+                        <option value="Crossbody">Crossbody</option>
+                        <option value="Clutch">Clutch</option>
+                        <option value="Backpack">Backpack</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="colorFilter">Boja:</label>
+                    <select id="colorFilter" class="form-control">
+                        <option value="">Sve boje</option>
+                        <option value="Crna">Crna</option>
+                        <option value="Bež">Bež</option>
+                        <option value="Crvena">Crvena</option>
+                        <option value="Kamel">Kamel</option>
+                        <option value="Zlatna">Zlatna</option>
+                        <option value="Srebrna">Srebrna</option>
+                        <option value="Maslinasta">Maslinasta</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Proizvodi će biti dinamički generisani -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt sekcija -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Kontaktiraj nas</h2>
+                    <div class="contact-item">
+                        <strong>Telefon:</strong>
+                        <a href="tel:+38736890123">+387 36 890 123</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <a href="mailto:info@mishka-bags.com">info@mishka-bags.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Adresa:</strong>
+                        <span>Ulica Kralja Tomislava 15, 88300 Čapljina, BiH</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Pinterest</a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Ime</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Poruka</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Pošalji poruku</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mishka</h3>
+                    <p>Kvalitetne ženske torbice koje spajaju stil i funkcionalnost. Svaka torbica je pažljivo odabrana za modernu ženu.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Linkovi</h4>
+                    <ul>
+                        <li><a href="#">Politika privatnosti</a></li>
+                        <li><a href="#">Uslovi korišćenja</a></li>
+                        <li><a href="#">Dostava i povrat</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mishka. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal za detalje proizvoda -->
+    <div class="modal hidden" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <h3 id="modalTitle"></h3>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="color-selection">
+                        <label for="colorSelect">Odaberite boju:</label>
+                        <select id="colorSelect" class="form-control">
+                            <!-- Opcije će biti dinamički dodane -->
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" id="addToCartBtn">Dodaj u košaricu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist sidebar -->
+    <div class="wishlist-sidebar hidden" id="wishlistSidebar">
+        <div class="wishlist-content">
+            <div class="wishlist-header">
+                <h3>Lista želja</h3>
+                <button class="wishlist-close" id="wishlistClose">&times;</button>
+            </div>
+            <div class="wishlist-items" id="wishlistItems">
+                <!-- Wishlist stavke će biti dinamički dodane -->
+            </div>
+            <div class="wishlist-footer">
+                <div class="wishlist-total">
+                    Ukupno: <span id="wishlistTotal">0€</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
